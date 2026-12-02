@@ -10,6 +10,8 @@ My daily learning, tasks and practical implementations during the **DriveReady A
 - Day 4 – Tools, Structured Output and Google Sheets
 - Day 5 – Retrieval-Augmented Generation (RAG) – PDF Question Answering
 - Day 6 – LangGraph Chatbot with Tools
+- Day 7 – Building an AI Agent System
+- Day 8 – An AI Workforce with a Supervisor
 
 I will update this repository regularly with daily tasks, Python code, learning notes and practical implementations as I progress through the training.
 
